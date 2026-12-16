@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Folder Name="/Элементы решения/">
+    <File Path="Restoran/bg.jpg" />
+  </Folder>
+  <Project Path="Restoran/Restoran.csproj" Id="11444d7b-271f-4d53-b528-4558ddc718f7">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
